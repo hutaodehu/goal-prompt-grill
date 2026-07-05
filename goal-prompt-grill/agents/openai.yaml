@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Prompt Grill"
+  short_description: "访谈对齐任务边界并生成可执行的 Codex Goal 提示词"
+  default_prompt: "Use $goal-prompt-grill to interview me and turn this task into a Codex Goal prompt."
